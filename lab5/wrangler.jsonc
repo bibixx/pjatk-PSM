@@ -1,0 +1,12 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "conway",
+  "account_id": "2c31eb6429b7b80f9dadc240dd343dcb",
+  "compatibility_date": "2026-12-17",
+  "routes": [{ "pattern": "conway.legiec.io", "custom_domain": true }],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./public"
+  }
+}
